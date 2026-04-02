@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Hitachi Customer Colours</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- LEFT: viewer -->
+    <div class="left">
+
+      <div class="model-sw">
+        <button class="mbtn active" onclick="switchModel('crex-us', this)">CREX US-type</button>
+        <button class="mbtn" onclick="switchModel('crex', this)">CREX</button>
+        <button class="mbtn" onclick="switchModel('wex', this)">WEX</button>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="base-canvas"></canvas>
+        <canvas id="arm-canvas"></canvas>
+        <canvas id="body-canvas"></canvas>
+      </div>
+
+      <div class="slots">
+        <div class="slot active" id="slot1" onclick="setSlot(1)">
+          <div class="slot-dot" id="dot1"></div>
+          <div>
+            <div class="slot-label">Colour 1 — Arm & Boom</div>
+            <div class="slot-ral" id="ral1">RAL 2009</div>
+            <div class="slot-parts">Parts 1 · 2 · 3</div>
+          </div>
+        </div>
+        <div class="slot" id="slot2" onclick="setSlot(2)">
+          <div class="slot-dot" id="dot2"></div>
+          <div>
+            <div class="slot-label">Colour 2 — Body</div>
+            <div class="slot-ral" id="ral2">RAL 2009</div>
+            <div class="slot-parts">Parts 4 · 5</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: palette -->
+    <div class="right">
+
+      <div class="pal-hdr">RAL LIBRARY — PPG DELFLEET ONE</div>
+
+      <div class="slot-sw">
+        <button class="sbtn active" id="btn1" onclick="setSlot(1)">Colour 1 — Arm</button>
+        <button class="sbtn" id="btn2" onclick="setSlot(2)">Colour 2 — Body</button>
+      </div>
+
+      <div class="pal-scroll" id="palette"></div>
+
+      <div class="pal-foot">
+        <div class="pd" id="fd1"></div>
+        <span class="plus">+</span>
+        <div class="pd" id="fd2"></div>
+        <div class="ft">
+          <strong id="fr1">RAL 2009</strong> + <strong id="fr2">RAL 2009</strong>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
