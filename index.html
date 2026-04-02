@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Hitachi Customer Colours — Single Colour</title>
+  <link rel="stylesheet" href="css/style2.css"/>
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- LEFT: viewer -->
+    <div class="left">
+
+      <div class="model-sw">
+        <button class="mbtn active" onclick="switchModel('crex-us', this)">CREX US-type</button>
+        <button class="mbtn" onclick="switchModel('crex', this)">CREX</button>
+        <button class="mbtn" onclick="switchModel('wex', this)">WEX</button>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="base-canvas"></canvas>
+        <canvas id="arm-canvas"></canvas>
+        <canvas id="body-canvas"></canvas>
+      </div>
+
+      <div class="slots">
+        <div class="slot active" id="slot1">
+          <div class="slot-dot" id="dot1"></div>
+          <div>
+            <div class="slot-label">Selected Colour — Full Machine</div>
+            <div class="slot-ral" id="ral1">RAL 2009</div>
+            <div class="slot-parts">All Parts</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: palette -->
+    <div class="right">
+
+      <div class="pal-hdr">RAL LIBRARY — PPG DELFLEET ONE</div>
+
+      <div class="pal-scroll" id="palette"></div>
+
+      <div class="pal-foot">
+        <div class="pd" id="fd1"></div>
+        <div class="ft">
+          <strong id="fr1">RAL 2009</strong>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="js/app2.js"></script>
+</body>
+</html>
